@@ -1,0 +1,36 @@
+.footer {
+  background: #333;
+  color: white;
+  padding: 2rem;
+  text-align: center;
+  margin-top: auto;
+}
+
+.footprint ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footprint li {
+  margin: 0.5rem 0;
+}
+
+.footprint a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.footprint a:hover {
+  text-decoration: underline;
+}
+
+.copyright {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 1rem;
+  }
+}
